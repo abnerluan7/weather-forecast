@@ -1,5 +1,4 @@
 import { useState, FormEvent } from "react";
-import "./SearchPanel.css";
 
 interface SearchPanelProps {
   onSearch: (city: string) => void;
@@ -18,13 +17,16 @@ export default function SearchPanel({ onSearch, isLoading }: SearchPanelProps) {
   };
 
   return (
-    <aside className="search-panel">
-      <div className="search-panel__top">
-        <h2 className="search-panel__title">Search</h2>
-        <form onSubmit={handleSubmit} className="search-panel__form">
-          <div className="search-panel__input-wrapper">
+    <aside
+      className="w-full bg-white flex flex-col p-5 border-b border-panel-border
+        md:w-[260px] md:min-w-[260px] md:py-8 md:px-6 md:border-b-0 md:border-r md:justify-between"
+    >
+      <div>
+        <h2 className="text-2xl font-bold text-panel-title mb-5">Search</h2>
+        <form onSubmit={handleSubmit} className="w-full">
+          <div className="relative w-full">
             <svg
-              className="search-panel__icon"
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-placeholder pointer-events-none"
               width="16"
               height="16"
               viewBox="0 0 24 24"
@@ -39,7 +41,11 @@ export default function SearchPanel({ onSearch, isLoading }: SearchPanelProps) {
             </svg>
             <input
               type="text"
-              className="search-panel__input"
+              className="w-full py-2.5 pl-3.5 pr-9 border-[1.5px] border-input-border rounded-md
+                text-sm text-input-text bg-white outline-none transition-colors duration-200
+                placeholder:text-placeholder
+                focus:border-input-focus focus:ring-3 focus:ring-input-focus/10
+                disabled:opacity-50"
               placeholder="Search by city"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
@@ -50,8 +56,8 @@ export default function SearchPanel({ onSearch, isLoading }: SearchPanelProps) {
         </form>
       </div>
 
-      <div className="search-panel__disclaimer">
-        <p>
+      <div className="hidden md:block mt-auto">
+        <p className="text-[10px] leading-relaxed text-disclaimer">
           The information provided by this weather application is for general
           informational purposes only. All weather data, forecasts, and alerts
           are obtained from third-party sources and are provided "as is" without

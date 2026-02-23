@@ -7,14 +7,14 @@ describe("WeatherIcon", () => {
     const { container } = render(<WeatherIcon main="Clear" />);
     const icon = container.querySelector("i");
     expect(icon).toHaveClass("wi-day-sunny");
-    expect(icon).toHaveClass("weather-icon--large");
+    expect(icon).toHaveClass("text-[100px]");
   });
 
   it("renders with small size when specified", () => {
     const { container } = render(<WeatherIcon main="Rain" size="small" />);
     const icon = container.querySelector("i");
     expect(icon).toHaveClass("wi-rain");
-    expect(icon).toHaveClass("weather-icon--small");
+    expect(icon).toHaveClass("text-[28px]");
   });
 
   it("falls back to sunny icon for unknown weather type", () => {

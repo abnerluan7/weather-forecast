@@ -28,9 +28,9 @@ A weather forecast application built with React, TypeScript, Node.js, and Expres
 
 This application uses the [OpenWeatherMap API](https://openweathermap.org/api) as its weather data source. The backend calls two endpoints:
 
-| Endpoint | Purpose | Docs |
-|---|---|---|
-| `GET /data/2.5/weather` | Current weather for a city (temperature, humidity, wind, condition) | [Current Weather](https://openweathermap.org/current) |
+| Endpoint                 | Purpose                                                                        | Docs                                                   |
+| ------------------------ | ------------------------------------------------------------------------------ | ------------------------------------------------------ |
+| `GET /data/2.5/weather`  | Current weather for a city (temperature, humidity, wind, condition)            | [Current Weather](https://openweathermap.org/current)  |
 | `GET /data/2.5/forecast` | 5-day forecast in 3-hour intervals (grouped into daily min/max by our backend) | [5 Day Forecast](https://openweathermap.org/forecast5) |
 
 Both calls use imperial units (Fahrenheit, mph) and are made in parallel for performance.
@@ -71,6 +71,7 @@ The backend will start on `http://localhost:3001`.
 
 ```bash
 cd frontend
+cp .env.example .env
 npm install
 npm run dev
 ```
