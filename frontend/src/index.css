@@ -1,0 +1,87 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:root {
+  /* Typography */
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* Colors — Search Panel */
+  --color-panel-bg: #ffffff;
+  --color-panel-border: #eeeeee;
+  --color-panel-title: #1a1a2e;
+  --color-input-border: #d0d0d0;
+  --color-input-focus: #4a90d9;
+  --color-input-focus-shadow: rgba(74, 144, 217, 0.1);
+  --color-input-text: #333333;
+  --color-placeholder: #999999;
+  --color-disclaimer: #666666;
+
+  /* Colors — Weather Display */
+  --color-gradient-start: #4a90d9;
+  --color-gradient-mid: #74b9ff;
+  --color-gradient-end: #a8d8ea;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: rgba(255, 255, 255, 0.85);
+  --color-text-muted: rgba(255, 255, 255, 0.7);
+  --color-text-disclaimer: rgba(255, 255, 255, 0.65);
+  --color-glass-bg: rgba(255, 255, 255, 0.18);
+  --color-glass-detail: rgba(255, 255, 255, 0.15);
+  --color-error-bg: rgba(255, 80, 80, 0.25);
+  --color-error-border: rgba(255, 255, 255, 0.2);
+  --color-spinner-track: rgba(255, 255, 255, 0.3);
+  --color-icon-shadow: rgba(0, 0, 0, 0.15);
+  --color-text-shadow: rgba(0, 0, 0, 0.1);
+  --color-label-highlight: rgba(255, 255, 255, 0.8);
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 16px;
+  --spacing-xl: 20px;
+  --spacing-2xl: 24px;
+  --spacing-3xl: 32px;
+  --spacing-4xl: 40px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+
+  /* Font Sizes */
+  --font-size-xs: 10px;
+  --font-size-sm: 11px;
+  --font-size-label: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 28px;
+  --font-size-4xl: 36px;
+  --font-size-5xl: 48px;
+  --font-size-icon-lg: 100px;
+  --font-size-icon-sm: 28px;
+
+  /* Layout */
+  --sidebar-width: 260px;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}

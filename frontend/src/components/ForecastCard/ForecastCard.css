@@ -1,0 +1,40 @@
+.forecast-card {
+  background: var(--color-glass-bg);
+  backdrop-filter: blur(6px);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-lg) var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  min-width: 90px;
+  flex: 1;
+}
+
+.forecast-card__day {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.forecast-card__temps {
+  display: flex;
+  gap: var(--spacing-xl);
+}
+
+.forecast-card__label {
+  font-size: var(--font-size-label);
+  font-weight: 500;
+  color: var(--color-label-highlight);
+}
+
+.forecast-card__values {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.forecast-card__temp {
+  font-size: var(--font-size-md);
+  font-weight: 600;
+  color: var(--color-text-primary);
+}

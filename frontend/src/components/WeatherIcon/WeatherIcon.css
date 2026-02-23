@@ -1,0 +1,10 @@
+.weather-icon--large {
+  font-size: var(--font-size-icon-lg);
+  color: var(--color-text-primary);
+  filter: drop-shadow(0 2px 8px var(--color-icon-shadow));
+}
+
+.weather-icon--small {
+  font-size: var(--font-size-icon-sm);
+  color: var(--color-text-primary);
+}
